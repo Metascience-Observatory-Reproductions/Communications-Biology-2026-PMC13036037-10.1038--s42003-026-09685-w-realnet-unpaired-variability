@@ -12,6 +12,10 @@
 Zitong Lu, Yile Wang and Julie D. Golomb, "Achieving more human brain-like vision via human EEG representational alignment", *Communications Biology* 9, article 463 (2026).
 DOI: [10.1038/s42003-026-09685-w](https://doi.org/10.1038/s42003-026-09685-w). Europe PMC: [PMC13036037](https://europepmc.org/article/PMC/PMC13036037).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The article trains ten individualised "ReAlnet" models and control models. Sheet `Fig_S2B` of `42003_2026_9685_MOESM4_ESM.xlsx` (Supplementary Data 2) has 45 rows and 15 columns: ReAlnet, Unpaired and Scrambled models at layers V1, V2, V4, IT and the output layer. 45 is the number of pairs among ten models (Fig. 2 caption: "Each circle dot indicates a pair of two personalized ReAlnets or two human subjects"), but the sheet does not label its rows.
@@ -177,7 +181,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by grants from the National Institutes of Health (R01-EY025648) and the National Science Foundation (NSF 1848939) to Julie D. Golomb."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
